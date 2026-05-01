@@ -3,13 +3,13 @@
     <channel>
         <title>ghosti</title>
         <item>
-            <title>1.2.24</title>
-            <pubDate>Thu, 30 Apr 2026 19:51:11 +0200</pubDate>
+            <title>1.2.25</title>
+            <pubDate>Fri, 01 May 2026 10:34:17 +0200</pubDate>
             <sparkle:version>56</sparkle:version>
-            <sparkle:shortVersionString>1.2.24</sparkle:shortVersionString>
+            <sparkle:shortVersionString>1.2.25</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/baranskyi/ghosti/releases/download/v1.2.24/ghosti-1.2.24.dmg" length="14576600" type="application/octet-stream" sparkle:edSignature="dsFFzA4uqigNcI3QwSCiTRTuyU9B3kiguclh14HS95bxhwWmW0VZwGoNu/IZkfzr4f7gRm5a9XPVWJ/mtD2WBg=="/>
+            <enclosure url="https://github.com/baranskyi/ghosti/releases/download/v1.2.25/ghosti-1.2.25.dmg" length="14578361" type="application/octet-stream" sparkle:edSignature="NqNR4OzTamMReyrflN5iSM7Q+81XWxcxj3rV7625vCvzmOtz00jfIPx74JHTCdv/GXxbOa9p+qi4SylSF/wBCQ=="/>
         </item>
     </channel>
 </rss>
